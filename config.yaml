@@ -1,0 +1,19 @@
+tickers:
+  - VOW3.DE
+  - ZIM
+
+start_date: "2018-01-01"
+forecast_horizon_days: 1
+
+indicators:
+  rsi_period: 14
+  sma_short: 20
+  sma_long: 50
+
+model:
+  type: random_forest
+  n_estimators: 400
+  max_depth: 6
+
+signals:
+  threshold: 0.002

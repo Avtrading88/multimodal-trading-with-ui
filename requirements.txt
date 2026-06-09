@@ -1,0 +1,29 @@
+# Core data stack
+numpy>=1.26
+pandas>=2.2
+pyarrow>=16.0
+
+# Market data
+yfinance>=0.2.40
+
+# Machine learning
+scikit-learn>=1.5
+
+# NLP / sentiment / Hugging Face datasets
+transformers>=4.44
+torch>=2.3
+datasets>=2.20
+huggingface-hub>=0.23
+accelerate>=0.33
+
+# Experiment tracking and monitoring
+mlflow>=2.14
+evidently>=0.7
+
+# API backend
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+
+# Utilities
+tqdm>=4.66
