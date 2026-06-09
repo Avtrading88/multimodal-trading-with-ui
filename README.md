@@ -295,54 +295,6 @@ These results are from a backtest and should not be interpreted as future expect
 
 ---
 
-## Data Quality Checks
-
-A helper script can be used to inspect missing values, duplicate dates, suspicious price moves, numeric outliers, and target noise:
-
-```powershell
-python check_data_quality.py
-```
-
-Example output files:
-
-```text
-outputs/data_quality/AAPL_missing_values.csv
-outputs/data_quality/AAPL_duplicate_dates.csv
-outputs/data_quality/AAPL_suspicious_price_moves.csv
-outputs/data_quality/AAPL_numeric_outliers.csv
-outputs/data_quality/AAPL_target_noise.csv
-```
-
----
-
-## Notes About Large Files
-
-Do not commit large generated files such as:
-
-```text
-data/raw/*.csv
-data/social/*.parquet
-data/cache/*
-outputs/*.csv
-mlruns/
-```
-
-Recommended `.gitignore` entries:
-
-```gitignore
-.venv/
-__pycache__/
-*.pyc
-mlruns/
-mlflow.db
-outputs/
-data/raw/
-data/social/
-data/cache/
-*.log
-```
-
----
 
 ## Portfolio / GitHub Notes
 
