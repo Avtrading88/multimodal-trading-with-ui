@@ -296,7 +296,7 @@ These results are from a backtest and should not be interpreted as future expect
 ---
 
 
-## Portfolio / GitHub Notes
+## Portfolio Notes
 
 This repository can be presented as a machine learning engineering project because it includes:
 
